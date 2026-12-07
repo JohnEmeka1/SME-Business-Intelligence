@@ -294,94 +294,11 @@ SME-Business-Intelligence/
 
 *The tree above describes the intended final structure. Adjust filenames to match the scripts actually included in the repository.*
 
-## Local Setup & Installation
 
-### Prerequisites
 
-Install the following before running the project:
 
-- Python 3.10 or later
-- XAMPP with MariaDB
-- Git
-- Visual Studio Code
 
-### 1. Clone the repository
 
-```bash
-git clone https://github.com/YOUR-USERNAME/SME-Business-Intelligence.git
-cd SME-Business-Intelligence
-```
-
-### 2. Create a virtual environment
-
-Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure environment variables
-
-Create your local `.env` file using `.env.example` as a template.
-
-Example:
-
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=root
-DB_PASSWORD=
-DB_NAME=sme_database
-```
-
-Update the values to match your local MariaDB configuration. Never commit the actual `.env` file.
-
-### 5. Create the database
-
-Start MySQL/MariaDB from XAMPP.
-
-Create the database:
-
-```sql
-CREATE DATABASE sme_database;
-```
-
-Import `database/schema.sql` into the database using phpMyAdmin or your preferred MariaDB client.
-
-### 6. Generate the datasets
-
-```bash
-python src/generate_data.py
-```
-
-### 7. Load the data
-
-```bash
-python src/load_data.py
-```
-
-### 8. Run the analysis
-
-```bash
-python src/analyze_sales.py
-python src/store_analysis.py
-python src/campaign_analysis.py
-```
-
-### 9. View the dashboard
-
-Open the dashboard screenshots in:
-
-```text
-dashboard/dashboard_screenshots/
-```
 
 The Power BI report images are included as static visual documentation. Interactive Power BI functionality requires the original report file, if separately provided.
 
