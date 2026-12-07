@@ -1,0 +1,6 @@
+store_id,store_name,location,city,state,opening_date
+STORE001,TechHub Ikeja,Computer Village,Ikeja,Lagos,2024-05-15
+STORE002,TechHub Lekki,Lekki Phase 1,Lekki,Lagos,2023-04-14
+STORE003,TechHub Abuja,Wuse 2,Abuja,FCT,2023-09-25
+STORE004,TechHub Port Harcourt,GRA,Port Harcourt,Rivers,2022-06-26
+STORE005,TechHub Enugu,Independence Layout,Enugu,Enugu,2024-04-13
