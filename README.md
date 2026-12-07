@@ -298,10 +298,6 @@ SME-Business-Intelligence/
 
 
 
-
-
-The Power BI report images are included as static visual documentation. Interactive Power BI functionality requires the original report file, if separately provided.
-
 ## Challenges & What I Learned
 
 ### Relational Data Design
